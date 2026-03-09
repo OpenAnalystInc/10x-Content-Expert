@@ -1,0 +1,29 @@
+{
+  "name": "10x-content-expert",
+  "version": "2.0.0",
+  "description": "AI Content Expert — 30 specialized skills for content creation, Canva design, and file editing",
+  "type": "module",
+  "main": "setup.py",
+  "scripts": {
+    "setup": "node scripts/setup-check.js",
+    "setup:wizard": "python setup.py",
+    "canvas": "cd tldraw-canvas && npm run dev",
+    "canvas:build": "cd tldraw-canvas && npm run build",
+    "canvas:install": "cd tldraw-canvas && npm install"
+  },
+  "keywords": [
+    "content",
+    "copywriting",
+    "canva",
+    "presentations",
+    "email",
+    "social-media",
+    "claude-code",
+    "ai-agents"
+  ],
+  "author": "10x.in",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

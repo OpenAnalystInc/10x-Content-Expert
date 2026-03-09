@@ -1,0 +1,44 @@
+# Environment
+.env
+.env.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Output files
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Credentials
+credentials/
+token.json
+
+# Node
+node_modules/
+tldraw-canvas/node_modules/
+tldraw-canvas/dist/
+
+# Claude local config
+.claude/.ck.json
+.claude/.ckignore
+.claude/settings.local.json
+
+# Setup marker
+.setup_complete

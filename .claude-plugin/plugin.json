@@ -1,0 +1,83 @@
+{
+  "name": "10x-content-expert",
+  "version": "2.0.0",
+  "description": "Comprehensive content creation skill for Claude Code. Creates emails, social media content, presentations, blogs, and more. Analyzes transcripts and references to generate high-quality, brand-aligned content. Includes Canva API integration for design creation when explicitly requested.",
+  "author": "10x.in",
+  "repository": "https://github.com/Anit-1to10x/10x-content-expert",
+  "license": "MIT",
+  "skills": [
+    ".claude/skills/content-manager/SKILL.md",
+    ".claude/skills/content-analyzer/SKILL.md",
+    ".claude/skills/email-copywriter/SKILL.md",
+    ".claude/skills/social-media-writer/SKILL.md",
+    ".claude/skills/presentation-content/SKILL.md",
+    ".claude/skills/blog-article-writer/SKILL.md",
+    ".claude/skills/hook-generator/SKILL.md",
+    ".claude/skills/nurture-sequence/SKILL.md",
+    ".claude/skills/content-repurposer/SKILL.md",
+    ".claude/skills/brand-voice-manager/SKILL.md",
+    ".claude/skills/content-frameworks/SKILL.md",
+    ".claude/skills/local-file-manager/SKILL.md",
+    ".claude/skills/local-pdf-editor/SKILL.md",
+    ".claude/skills/local-pptx-editor/SKILL.md",
+    ".claude/skills/local-docx-editor/SKILL.md",
+    ".claude/skills/local-xlsx-editor/SKILL.md",
+    ".claude/skills/canva-manager/SKILL.md",
+    ".claude/skills/canva-explorer/SKILL.md",
+    ".claude/skills/canva-export/SKILL.md",
+    ".claude/skills/canva-image-editor/SKILL.md",
+    ".claude/skills/canva-presentation/SKILL.md",
+    ".claude/skills/canva-video/SKILL.md",
+    ".claude/skills/canva-folder-organizer/SKILL.md",
+    ".claude/skills/canva-asset-manager/SKILL.md",
+    ".claude/skills/canva-brand-kit/SKILL.md",
+    ".claude/skills/canva-content-generator/SKILL.md",
+    ".claude/skills/canva-design-terminology/SKILL.md",
+    ".claude/skills/mega-manager/SKILL.md",
+    ".claude/skills/mega-transcriber/SKILL.md",
+    ".claude/skills/tldraw-canvas/SKILL.md"
+  ],
+  "agents": [
+    ".claude/agents/content-planner.md",
+    ".claude/agents/content-analyzer-agent.md",
+    ".claude/agents/content-executor.md"
+  ],
+  "commands": [
+    ".claude/commands/setup.md",
+    ".claude/commands/content.md",
+    ".claude/commands/canva.md",
+    ".claude/commands/mega.md"
+  ],
+  "requires": {
+    "python": ">=3.9",
+    "node": ">=18.0.0",
+    "packages": [
+      "python-pptx",
+      "python-docx",
+      "openpyxl",
+      "PyPDF2",
+      "pdfplumber",
+      "Pillow",
+      "rich",
+      "python-dotenv",
+      "requests",
+      "flask",
+      "reportlab",
+      "pdf2docx",
+      "pandas"
+    ],
+    "optional_packages": [
+      "openai-whisper",
+      "ffmpeg-python",
+      "torch"
+    ]
+  },
+  "directories": {
+    "input": "input/",
+    "output": "output/",
+    "references": "references/",
+    "samples": "samples/",
+    "scripts": "scripts/",
+    "canvas": "tldraw-canvas/"
+  }
+}
