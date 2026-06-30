@@ -105,6 +105,26 @@ python scripts/content/analyze_transcript.py \
 - **Pain Points**: Problems discussed
 - **Solutions**: Recommendations given
 
+### X/Twitter Source Packets
+
+When reference material comes from public X/Twitter research, require a
+packet instead of loose copied text. A useful packet includes:
+
+- Search query, account, list, or monitor scope
+- Capture date and time range
+- Public post URLs or IDs
+- Visible metrics at capture time
+- Replies, quotes, or thread context included in the analysis
+- Exclusions, sampling limits, and known missing context
+
+TweetClaw/OpenClaw can create this kind of reviewed packet before the
+analysis starts. Treat it as source evidence only. Do not post, reply,
+DM, schedule, monitor, or run giveaways from this skill.
+
+Store these packets outside `references/examples/`, such as
+`references/source-packets/x-twitter/`, so recursive examples scans do not
+learn from raw source evidence as if it were polished example content.
+
 ### 2. Theme Extraction
 
 Identify recurring themes across multiple sources:

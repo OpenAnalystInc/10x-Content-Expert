@@ -182,6 +182,20 @@ CTA (Closing):
      --output output/analysis/linkedin_patterns.json
    ```
 
+   If the request depends on current public X/Twitter context, look for a
+   reviewed source packet first:
+
+   ```bash
+   find references/examples/source-packets/x-twitter/ -type f 2>/dev/null
+   ```
+
+   A usable packet should include the query or account scope, capture
+   date, public post URLs or IDs, visible metrics, included replies or
+   quotes, and any sampling limits. TweetClaw/OpenClaw packets are source
+   evidence only: use them for hooks, proof points, objections, language,
+   and thread context. Do not post, reply, DM, schedule, monitor, or run
+   giveaways from this skill.
+
 3. **Select Hook Strategy**
    - Match hook type to content
    - Consider audience awareness level
