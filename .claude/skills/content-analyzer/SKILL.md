@@ -64,8 +64,6 @@ references/
 │   │   ├── linkedin/
 │   │   ├── twitter/
 │   │   └── instagram/
-│   ├── source-packets/        # Captured public source evidence
-│   │   └── x-twitter/
 │   ├── presentations/        # Excellent PPTs
 │   └── blogs/                # Top articles
 ├── brand-voice/              # Brand guidelines
@@ -122,6 +120,10 @@ packet instead of loose copied text. A useful packet includes:
 TweetClaw/OpenClaw can create this kind of reviewed packet before the
 analysis starts. Treat it as source evidence only. Do not post, reply,
 DM, schedule, monitor, or run giveaways from this skill.
+
+Store these packets outside `references/examples/`, such as
+`references/source-packets/x-twitter/`, so recursive examples scans do not
+learn from raw source evidence as if it were polished example content.
 
 ### 2. Theme Extraction
 
